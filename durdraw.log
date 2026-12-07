@@ -1,0 +1,339 @@
+{"timestamp": "2026-12-06T13:07:18.376387-04:00", "level": "INFO", "name": "durdraw.ui_curses", "msg": "UserInterface created", "data": {}}
+{"timestamp": "2026-12-06T13:07:18.392112-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:07:18.394000-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:07:18.422350-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 405, "pct": 0.25}}
+{"timestamp": "2026-12-06T13:07:18.423681-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 405, "total": 405, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:07:18.544318-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:07:18.550535-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 405, "pct": 0.25}}
+{"timestamp": "2026-12-06T13:07:18.556545-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 405, "total": 405, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:07:18.558314-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 6, "height": 72}}
+{"timestamp": "2026-12-06T13:07:18.558314-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 6, "height": 72}}
+{"timestamp": "2026-12-06T13:07:18.559235-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:07:18.564121-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:07:18.565105-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T13:07:18.576815-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 79, "sizeY": 109}}
+{"timestamp": "2026-12-06T13:07:18.611085-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:07:18.671460-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:07:18.707590-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:07:18.735356-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:07:18.762579-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:07:18.789267-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:07:18.817779-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:07:18.843474-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:08:34.956039-04:00", "level": "INFO", "name": "durdraw.ui_curses", "msg": "UserInterface created", "data": {}}
+{"timestamp": "2026-12-06T13:08:34.985896-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:08:34.991001-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:08:35.155678-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:08:35.158546-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 79, "sizeY": 109}}
+{"timestamp": "2026-12-06T13:08:35.174321-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:08:35.204776-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:08:35.234311-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:08:35.280029-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:08:35.323659-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:08:35.350835-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:08:35.377807-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:08:35.403764-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:09:48.542531-04:00", "level": "INFO", "name": "durdraw.ui_curses", "msg": "UserInterface created", "data": {}}
+{"timestamp": "2026-12-06T13:09:48.556868-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:09:48.558399-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:09:48.737066-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:09:48.738196-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 79, "sizeY": 109}}
+{"timestamp": "2026-12-06T13:09:48.753348-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:09:48.780984-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:09:48.809363-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:09:48.836322-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:09:48.873427-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:09:48.904764-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:09:48.932378-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:09:48.958376-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:09:52.786970-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T13:09:52.788470-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 0, "n_files": 9}}
+{"timestamp": "2026-12-06T13:09:54.244031-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 1, "n_files": 9}}
+{"timestamp": "2026-12-06T13:09:54.854984-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:09:54.856531-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:09:54.893786-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 368, "pct": 0.27}}
+{"timestamp": "2026-12-06T13:09:54.894761-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 368, "total": 368, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:09:54.898695-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:09:54.899032-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 368, "pct": 0.27}}
+{"timestamp": "2026-12-06T13:09:54.900045-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 368, "total": 368, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:09:54.900939-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 10, "height": 9}}
+{"timestamp": "2026-12-06T13:09:54.905362-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:09:54.906023-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T13:09:59.667194-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T13:09:59.668652-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 1, "n_files": 9}}
+{"timestamp": "2026-12-06T13:10:01.652415-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 4, "n_files": 9}}
+{"timestamp": "2026-12-06T13:10:05.462572-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 8, "n_files": 9}}
+{"timestamp": "2026-12-06T13:10:08.909266-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:10:08.910390-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:10:08.933547-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 741, "pct": 0.13}}
+{"timestamp": "2026-12-06T13:10:08.934996-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 741, "total": 741, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:10:08.938915-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:10:08.939349-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 741, "pct": 0.13}}
+{"timestamp": "2026-12-06T13:10:08.941300-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 741, "total": 741, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:10:08.942437-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 13, "height": 19}}
+{"timestamp": "2026-12-06T13:10:08.946741-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:10:08.947424-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T13:11:33.377583-04:00", "level": "INFO", "name": "durdraw.ui_curses", "msg": "UserInterface created", "data": {}}
+{"timestamp": "2026-12-06T13:11:33.393675-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:11:33.395092-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:11:33.561413-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:11:33.562331-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 79, "sizeY": 109}}
+{"timestamp": "2026-12-06T13:11:33.576908-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:11:33.602127-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:11:33.625966-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:11:33.657597-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:11:33.683034-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:11:33.707219-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:11:33.730615-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:11:33.752867-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:11:37.405781-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T13:11:37.407622-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 0, "n_files": 5}}
+{"timestamp": "2026-12-06T13:11:38.644009-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 1, "n_files": 5}}
+{"timestamp": "2026-12-06T13:11:42.924090-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:11:42.926102-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:11:42.957894-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 368, "pct": 0.27}}
+{"timestamp": "2026-12-06T13:11:42.958876-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 368, "total": 368, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:11:42.963883-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:11:42.964442-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 368, "pct": 0.27}}
+{"timestamp": "2026-12-06T13:11:42.965511-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 368, "total": 368, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:11:42.966455-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 10, "height": 9}}
+{"timestamp": "2026-12-06T13:11:42.970837-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:11:42.971636-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T13:12:00.126684-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T13:12:00.127741-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 1, "n_files": 5}}
+{"timestamp": "2026-12-06T13:12:01.438928-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 2, "n_files": 5}}
+{"timestamp": "2026-12-06T13:12:02.143238-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:12:02.144816-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:12:02.168965-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 741, "pct": 0.13}}
+{"timestamp": "2026-12-06T13:12:02.170442-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 741, "total": 741, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:12:02.174058-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:12:02.174476-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 741, "pct": 0.13}}
+{"timestamp": "2026-12-06T13:12:02.176228-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 741, "total": 741, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:12:02.178078-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 13, "height": 19}}
+{"timestamp": "2026-12-06T13:12:02.186413-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:12:02.187437-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T13:12:14.821794-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T13:12:14.822912-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 2, "n_files": 5}}
+{"timestamp": "2026-12-06T13:12:16.672523-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 3, "n_files": 5}}
+{"timestamp": "2026-12-06T13:12:17.810715-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:12:17.812088-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:12:17.838353-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 473, "pct": 0.21}}
+{"timestamp": "2026-12-06T13:12:17.839271-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 473, "total": 473, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:12:17.842824-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:12:17.843172-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 473, "pct": 0.21}}
+{"timestamp": "2026-12-06T13:12:17.844269-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 473, "total": 473, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:12:17.845164-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 9, "height": 12}}
+{"timestamp": "2026-12-06T13:12:17.849608-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:12:17.850298-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T13:12:39.065055-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T13:12:39.065954-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 3, "n_files": 5}}
+{"timestamp": "2026-12-06T13:12:41.053483-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:12:41.054688-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:12:41.078520-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 520, "pct": 0.19}}
+{"timestamp": "2026-12-06T13:12:41.080517-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 520, "total": 520, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:12:41.084666-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:12:41.085094-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 520, "pct": 0.19}}
+{"timestamp": "2026-12-06T13:12:41.086650-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 520, "total": 520, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:12:41.087937-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 15, "height": 15}}
+{"timestamp": "2026-12-06T13:12:41.092395-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:12:41.093398-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T13:19:01.668924-04:00", "level": "INFO", "name": "durdraw.ui_curses", "msg": "UserInterface created", "data": {}}
+{"timestamp": "2026-12-06T13:19:01.682784-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:19:01.684061-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:19:01.849626-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:19:01.850457-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 79, "sizeY": 109}}
+{"timestamp": "2026-12-06T13:19:01.872681-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:19:01.918869-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:19:01.961174-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:19:01.991751-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:19:02.021131-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:19:02.050059-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:19:02.075985-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:19:02.100957-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T13:19:04.553989-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T13:19:04.555711-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 0, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:06.512423-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 0, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:06.976528-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 1, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:07.422824-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 2, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:07.648174-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 3, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:07.869994-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 4, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:08.500593-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 5, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:09.032067-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:19:09.033379-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:19:09.059111-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 590, "pct": 0.17}}
+{"timestamp": "2026-12-06T13:19:09.060511-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 590, "total": 590, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:19:09.064639-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:19:09.065021-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 590, "pct": 0.17}}
+{"timestamp": "2026-12-06T13:19:09.066631-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 590, "total": 590, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:19:09.067898-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 13, "height": 19}}
+{"timestamp": "2026-12-06T13:19:09.072960-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:19:09.073964-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T13:19:15.498349-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T13:19:15.499884-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 5, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:16.141240-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 6, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:16.442688-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 7, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:17.480297-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:19:17.481658-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:19:17.504703-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 697, "pct": 0.14}}
+{"timestamp": "2026-12-06T13:19:17.506485-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 697, "total": 697, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:19:17.510289-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:19:17.510742-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 697, "pct": 0.14}}
+{"timestamp": "2026-12-06T13:19:17.512626-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 697, "total": 697, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:19:17.513940-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 16, "height": 21}}
+{"timestamp": "2026-12-06T13:19:17.518082-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:19:17.519008-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T13:19:33.708381-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T13:19:33.710046-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 7, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:35.057191-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 8, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:43.939723-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 9, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:44.131022-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 10, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:44.325347-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 11, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:44.496386-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 12, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:45.141494-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:19:45.142703-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:19:45.168278-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 937, "pct": 0.11}}
+{"timestamp": "2026-12-06T13:19:45.169920-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 937, "total": 937, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:19:45.174408-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:19:45.174754-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 937, "pct": 0.11}}
+{"timestamp": "2026-12-06T13:19:45.176788-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 937, "total": 937, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:19:45.177956-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 16, "height": 21}}
+{"timestamp": "2026-12-06T13:19:45.182529-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:19:45.183610-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T13:19:57.187403-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T13:19:57.188823-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 12, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:58.139500-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 11, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:58.533484-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 10, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:58.879165-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 9, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:59.140843-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 8, "n_files": 13}}
+{"timestamp": "2026-12-06T13:19:59.385230-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 7, "n_files": 13}}
+{"timestamp": "2026-12-06T13:20:00.285339-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 6, "n_files": 13}}
+{"timestamp": "2026-12-06T13:20:00.666341-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T13:20:00.667736-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T13:20:00.693836-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 586, "pct": 0.17}}
+{"timestamp": "2026-12-06T13:20:00.695190-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 586, "total": 586, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:20:00.700290-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:20:00.700794-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 586, "pct": 0.17}}
+{"timestamp": "2026-12-06T13:20:00.703093-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 586, "total": 586, "pct": 100.0}}
+{"timestamp": "2026-12-06T13:20:00.704591-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 12, "height": 21}}
+{"timestamp": "2026-12-06T13:20:00.708920-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 26}}
+{"timestamp": "2026-12-06T13:20:00.709659-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 26}}
+{"timestamp": "2026-12-06T14:19:39.001894-04:00", "level": "INFO", "name": "durdraw.ui_curses", "msg": "UserInterface created", "data": {}}
+{"timestamp": "2026-12-06T14:19:39.015287-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T14:19:39.017017-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T14:19:39.244168-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:19:39.248147-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 79, "sizeY": 109}}
+{"timestamp": "2026-12-06T14:19:39.266434-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:19:39.320711-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:19:39.378402-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:19:39.427875-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:19:39.460418-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:19:39.489051-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:19:39.521453-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:19:39.574643-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:19:46.518845-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T14:19:46.519926-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T14:19:50.446178-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T14:19:50.449073-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 0, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:51.982950-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 1, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:52.229928-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 2, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:52.255332-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 3, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:52.280637-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 4, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:52.307719-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 5, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:52.491894-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 6, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:52.675427-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 7, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:52.839944-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 8, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:52.987873-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 9, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:53.161944-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 10, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:53.344972-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 11, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:53.515237-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 12, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:53.720079-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 13, "n_files": 14}}
+{"timestamp": "2026-12-06T14:19:54.338146-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T14:19:54.340511-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T14:19:54.422759-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 5467, "pct": 0.02}}
+{"timestamp": "2026-12-06T14:19:54.435360-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 5467, "total": 5467, "pct": 100.0}}
+{"timestamp": "2026-12-06T14:19:54.444708-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 46}}
+{"timestamp": "2026-12-06T14:19:54.445333-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 5467, "pct": 0.02}}
+{"timestamp": "2026-12-06T14:19:54.463588-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 5467, "total": 5467, "pct": 100.0}}
+{"timestamp": "2026-12-06T14:19:54.469394-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 44, "height": 46}}
+{"timestamp": "2026-12-06T14:19:54.479303-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 46}}
+{"timestamp": "2026-12-06T14:19:54.480316-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 46}}
+{"timestamp": "2026-12-06T14:30:49.362953-04:00", "level": "INFO", "name": "durdraw.ui_curses", "msg": "UserInterface created", "data": {}}
+{"timestamp": "2026-12-06T14:30:49.410295-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T14:30:49.411846-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T14:30:49.753032-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:30:49.757902-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 79, "sizeY": 109}}
+{"timestamp": "2026-12-06T14:30:49.820032-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:30:49.866690-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:30:49.914617-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:30:49.958599-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:30:50.006258-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:30:50.050751-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:30:50.095317-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:30:50.141801-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:30:59.809382-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T14:30:59.812860-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 0, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:00.828634-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 1, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.076141-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 2, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.099882-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 3, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.126063-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 4, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.150384-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 5, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.178291-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 6, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.206889-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 7, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.230905-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 8, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.261368-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 9, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.289450-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 10, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.527933-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 11, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.729052-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 12, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:01.891292-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 13, "n_files": 14}}
+{"timestamp": "2026-12-06T14:31:02.413070-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T14:31:02.414515-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T14:31:02.467715-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 11659, "pct": 0.01}}
+{"timestamp": "2026-12-06T14:31:02.493555-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 11659, "total": 11659, "pct": 100.0}}
+{"timestamp": "2026-12-06T14:31:02.503664-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 41}}
+{"timestamp": "2026-12-06T14:31:02.504268-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 11659, "pct": 0.01}}
+{"timestamp": "2026-12-06T14:31:02.534110-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 11659, "total": 11659, "pct": 100.0}}
+{"timestamp": "2026-12-06T14:31:02.542501-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 39, "height": 74}}
+{"timestamp": "2026-12-06T14:31:02.552040-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 41}}
+{"timestamp": "2026-12-06T14:31:02.553362-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 41}}
+{"timestamp": "2026-12-06T14:40:56.430494-04:00", "level": "INFO", "name": "durdraw.ui_curses", "msg": "UserInterface created", "data": {}}
+{"timestamp": "2026-12-06T14:40:56.446010-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T14:40:56.447594-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T14:40:56.595837-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:40:56.596939-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 79, "sizeY": 109}}
+{"timestamp": "2026-12-06T14:40:56.616154-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:40:56.641574-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:40:56.667026-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:40:56.690471-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:40:56.715352-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:40:56.739832-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:40:56.767248-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:40:56.791292-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 79, "height": 109}}
+{"timestamp": "2026-12-06T14:41:00.616539-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 25}}
+{"timestamp": "2026-12-06T14:41:00.618375-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 0, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.039012-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 0, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.492262-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 1, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.741123-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 2, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.764266-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 3, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.789377-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 4, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.814401-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 5, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.839377-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 6, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.864050-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 7, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.889032-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 8, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.914120-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 9, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:02.939357-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 10, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:03.163432-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 11, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:03.403981-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 12, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:03.578951-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 13, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:03.752814-04:00", "level": "DEBUG", "name": "durdraw.ui_curses", "msg": "selected item number", "data": {"selected_item_number": 14, "n_files": 15}}
+{"timestamp": "2026-12-06T14:41:04.584005-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 23}}
+{"timestamp": "2026-12-06T14:41:04.588091-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 23}}
+{"timestamp": "2026-12-06T14:41:04.635115-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 1, "total": 11973, "pct": 0.01}}
+{"timestamp": "2026-12-06T14:41:04.668177-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 10001, "total": 11973, "pct": 83.53}}
+{"timestamp": "2026-12-06T14:41:04.674908-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "scanning", "data": {"i": 11973, "total": 11973, "pct": 100.0}}
+{"timestamp": "2026-12-06T14:41:04.682703-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 43}}
+{"timestamp": "2026-12-06T14:41:04.683107-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 1, "total": 11973, "pct": 0.01}}
+{"timestamp": "2026-12-06T14:41:04.707756-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 10001, "total": 11973, "pct": 83.53}}
+{"timestamp": "2026-12-06T14:41:04.712646-04:00", "level": "DEBUG", "name": "durdraw.ansiparse", "msg": "parsing", "data": {"i": 11973, "total": 11973, "pct": 100.0}}
+{"timestamp": "2026-12-06T14:41:04.722299-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 41, "height": 76}}
+{"timestamp": "2026-12-06T14:41:04.731881-04:00", "level": "INFO", "name": "durdraw.frame", "msg": "frame initialized", "data": {"width": 80, "height": 43}}
+{"timestamp": "2026-12-06T14:41:04.732771-04:00", "level": "INFO", "name": "durdraw.movie", "msg": "movie initialized", "data": {"sizeX": 80, "sizeY": 43}}
